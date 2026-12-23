@@ -1,0 +1,2 @@
+// js
+alert('hola mundo');
