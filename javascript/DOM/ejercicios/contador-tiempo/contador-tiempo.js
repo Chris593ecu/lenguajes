@@ -1,3 +1,5 @@
+//contador de caracteres en tiempo real
+
 const data = document.getElementById('text-input');
 
 const menssage = document.getElementById('char-count');
